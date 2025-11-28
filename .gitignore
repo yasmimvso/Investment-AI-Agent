@@ -1,0 +1,14 @@
+
+.neuro/
+.neuro
+neuro/
+venv/
+env/
+.env
+.env.*
+
+__pycache__/
+
+chroma_db/
+
+
